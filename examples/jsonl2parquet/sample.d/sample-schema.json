@@ -1,0 +1,10 @@
+{
+	"fields": [
+		{ "name": "timestamp", "dtyp": "Timestamp", "null": false },
+		{ "name": "is_active", "dtyp": "Boolean", "null": false },
+		{ "name": "message", "dtyp": "String", "null": false },
+		{ "name": "serial", "dtyp": "Integer", "null": false },
+		{ "name": "value", "dtyp": "Float", "null": false },
+		{ "name": "started", "dtyp": "Date", "null": false }
+	]
+}
